@@ -1,5 +1,5 @@
 include:
-    - component: $CI_SERVER_FQDN/home-lab/automations/docker-compose-service-deployment@v2.1.4
+    - component: $CI_SERVER_FQDN/home-lab/automations/docker-compose-service-deployment@v2.1.5
       inputs:
           vm-hostname: dns.vm.xbhl.intranet
           vm-ssh-username: $SSH_USER
