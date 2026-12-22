@@ -1,6 +1,6 @@
 # AdGuard Home
 
-> Version: `v1.0.2` | Image: `adguard/adguardhome:v1.0.2` | Upstream: https://github.com/AdguardTeam/AdGuardHome
+> Version: `v1.0.3` | Image: `adguard/adguardhome:v1.0.3` | Upstream: https://github.com/AdguardTeam/AdGuardHome
 
 Network-wide intranet DNS resolver, ad/tracker sinkhole, and custom DNS rewrite server.
 
